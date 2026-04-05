@@ -166,3 +166,21 @@
   gap: 20px;
   align-items: center;
 }
+
+/* Math Box */
+.math-box {
+  background: rgba(15, 23, 42, 0.8);
+  font-family: monospace;
+  color: var(--neon-cyan);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  margin: 15px 0;
+  text-align: center;
+  font-size: 1.1em;
+  box-shadow: inset 0 2px 10px rgba(0,0,0,0.2);
+}
+.math-box.success {
+  border-color: var(--neon-green);
+  background: rgba(16, 185, 129, 0.1);
+}
